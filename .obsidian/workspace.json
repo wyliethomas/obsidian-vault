@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "3cc372a2889c0f6f",
+    "type": "split",
+    "children": [
+      {
+        "id": "03bc9b58c938a9c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a955c78420fb505",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Omarchy/Microphone.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Microphone"
+            }
+          },
+          {
+            "id": "a84c0135c80e13a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Omarchy/Spotify.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spotify"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c7950cd7721e5309",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ebcd347bb065a37",
+        "type": "tabs",
+        "dimension": 71.25748502994011,
+        "children": [
+          {
+            "id": "7f913b29afff9578",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5d12796d330f5d35",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "10412eb80b261719",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "866dac6acfaada35",
+        "type": "tabs",
+        "dimension": 28.74251497005988,
+        "children": [
+          {
+            "id": "0e09b96802bf2d79",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2c775b25a45a75fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "a29d5c12dfe13e67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0546c9d567ad904e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Omarchy/Microphone.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Microphone"
+            }
+          },
+          {
+            "id": "b63299e7aa08d817",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.base",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "573f844776294551",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1d1279407664322b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.base",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "2a955c78420fb505",
+  "lastOpenFiles": [
+    "Omarchy/Spotify.md",
+    "Omarchy/Microphone.md",
+    "Work/Development/Rails/deploy_to_ubuntu_24.04/2_configure_server.md",
+    "Work/Development/Rails/deploy_to_ubuntu_24.04/1_install_ruby.md",
+    "Work/Development/Rails/deploy_to_ubuntu_24.04/README.md",
+    "Work/Databases/Postgres/install_with_vector_extensions.md",
+    "2025-12-09.md",
+    "Work/PXP 5.0.md",
+    "Work/Ministack/Miniproxy/mask-domains.md",
+    "Work/Ministack/Miniproxy/mask-subdomains.md",
+    "Work/Development/Jekyll/setup/automatic_setup.md",
+    "Work/Development/Rails/deploy_to_ubuntu_24.04/4_deploy_code.md",
+    "2025-12-05.md",
+    "Untitled 1.base",
+    "Untitled.canvas",
+    "Tasks/Action Items.md",
+    "Work/Ministack/servers.md",
+    "Work/Ministack/readme.md",
+    "Work/Ministack/how-to-install-ubuntu-on-the-mini.md",
+    "Omarchy",
+    "Work/Development/Docker/install_on_ubuntu.md",
+    "Work/Development/Rails/setup/manual_setup.md",
+    "Work/Development/Rails/setup/automatic_setup.md",
+    "Work/Development/Go/setup/README.md",
+    "Work/Ministack/Server Setup/jekyll/test_the_pipeline.md",
+    "Welcome.md",
+    "Work/Ministack/Server Setup/jekyll/secrets_and_variables.md",
+    "Work/Ministack/Server Setup/jekyll/clone_the_project.md",
+    "Work/Ministack/Server Setup/jekyll/tunnel.md",
+    "Work/Ministack/Miniproxy/assets/cf-cname.png",
+    "Work/Ministack/Miniproxy/assets",
+    "Work/Ministack/Server Setup/wordpress",
+    "Work/Ministack/Server Setup/rails",
+    "Work/Ministack/Server Setup/magento",
+    "Work/Ministack/Server Setup/jekyll",
+    "Work/Ministack/Local Setup/rails",
+    "Work/Ministack/Local Setup/jekyll/install_ruby",
+    "Work/Ministack/Local Setup/jekyll",
+    "Work/Ministack/miniproxy/assets/cf-cname.png",
+    "Work/Ministack/assets/tunnel.webp",
+    "Work/Ministack/assets/secrets.png",
+    "Work/Ministack/assets/oauth_write.png",
+    "Work/Ministack/assets/oauth_permission.png",
+    "Work/Ministack/assets/oauth.png",
+    "Work/Ministack/assets/machine_funnel.png",
+    "Work/Ministack/assets/image.png",
+    "Work/Ministack/assets/github_secrets.png"
+  ]
+}
